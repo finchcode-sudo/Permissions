@@ -39,4 +39,4 @@ jobs:
           name: PermissionManager-Debug
           path: app/build/outputs/apk/debug/app-debug.apk
           retention-days: 7
-          
+           
